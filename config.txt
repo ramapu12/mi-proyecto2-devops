@@ -1,0 +1,6 @@
+# Configuracion del entorno
+ 
+entorno=desarrollo
+version=1.0.0
+equipo=devops-training
+pipeline=activado
